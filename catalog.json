@@ -1,5 +1,5 @@
 {
-  "catalog_version": 5,
+  "catalog_version": 6,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -98,7 +98,7 @@
       "version": "2.0.0",
       "description": "Конструкции дорожных одежд: назначение покрытий, узлы, ведомости.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrKdo-2.0.0.zip",
-      "bundle_sha256": "FEF512DF552C05D5404B392451BA838AAF1DCC089973F5116B9C89FC16CDD013",
+      "bundle_sha256": "16484D11BF950C102AD09A189AC7C9392C47AB1F2F61C1AA773FE6F7313532A0",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
