@@ -1,5 +1,5 @@
 {
-  "catalog_version": 3,
+  "catalog_version": 4,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -17,7 +17,7 @@
       "version": "2.0.0",
       "description": "Библиотека LISP-программ: поиск, избранное, категории, описания, запуск в один клик и автозагрузка в каждый чертёж.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrLispManager-2.0.0.zip",
-      "bundle_sha256": "D072AE95307E9FDD1B5E94FF380FCFDE3E4E68D14C0533FBAB891C3D50878562",
+      "bundle_sha256": "1151EA30F2E7B68049061AB90B7E319B3FC7BBA5B3725327545833C2E980A37B",
       "help_url": "https://abrmove.ru/modules/abr-lisp-manager/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -27,7 +27,7 @@
       "version": "2.0.0",
       "description": "Спрямление ситуационного плана трассы для полосы над сеткой продольного профиля.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrPlanStrip-2.0.0.zip",
-      "bundle_sha256": "86B1842D9C03B391943D788D8DDDDFF7B080AA0E644AE0A5D33674A457314C59",
+      "bundle_sha256": "895B2D63B570B18F0968942CCADB022BDA94F6C42250D9889D603D8D7E5B5E8A",
       "help_url": "https://abrmove.ru/modules/abr-plan-strip/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -37,7 +37,7 @@
       "version": "2.0.0",
       "description": "Построение и оформление плана земляных масс по ГОСТ 21.508-2020 с расчётом объёмов по двум поверхностям.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrCartogram-2.0.0.zip",
-      "bundle_sha256": "762FECBA06D49FDC798EC4F8113A0A9B745252174C542919523CD9E3094685B9",
+      "bundle_sha256": "B390D85894049CA04B86569EB9F6B52FDF0ADDD1023D470031A193B77730A6A8",
       "help_url": "https://abrmove.ru/modules/abr-cartogram/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -47,7 +47,7 @@
       "version": "2.0.0",
       "description": "Проверка проезда расчётного транспортного средства: коридоры следа колёс и габарита кузова.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrVehiclePassage-2.0.0.zip",
-      "bundle_sha256": "A25E3D25F3C491F7A0106E07D11EE5BCBB0914DF9163CC5747EDF4FAE6DE8F9B",
+      "bundle_sha256": "7F6697CD9D75E2AF1C814596F246703179B38E5D0A5C70A7330EF9630835BF63",
       "help_url": "https://abrmove.ru/modules/abr-vehicle-passage/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -57,7 +57,7 @@
       "version": "2.0.0",
       "description": "Тайловые карты как растровая подложка чертежа: загрузка области, ресемплинг в систему координат чертежа, вставка одним растром.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrBasemap-2.0.0.zip",
-      "bundle_sha256": "A596D0F7CAC653C2C0E89859502A981F38875B1551D31781DB1D10FD28F9DD63",
+      "bundle_sha256": "DEA7AC98E929FAE05E4DE19DEB2130CBBF678B57638B530B5C81BFEE2470B4C9",
       "help_url": "https://abrmove.ru/modules/abr-basemap/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -67,7 +67,7 @@
       "version": "2.0.0",
       "description": "Рельеф из открытых данных как поверхность Civil 3D: выбор области в чертеже, загрузка DEM, построение поверхности в системе координат чертежа.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrDemLoader-2.0.0.zip",
-      "bundle_sha256": "D8002C6D793C673510A61629637E0A2E731E6D4F1A878EBDE85F8FA53F3F6AD6",
+      "bundle_sha256": "BA9CC67DCCE82F0D0197BFE65F9A7D05EE722C4C50ACAD48BFBBF04EE4120FD2",
       "help_url": "https://abrmove.ru/modules/abr-dem-loader/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -77,7 +77,7 @@
       "version": "2.0.0",
       "description": "Раскладка плитки по контуру и вдоль направляющей: полосы, ряды, схемы мощения, цветовые узоры и ведомость.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrPaving-2.0.0.zip",
-      "bundle_sha256": "68C29A963914B48AFD2984B8ABB660F56C7EC7E8B4F1DD791AE8DE0BD9533543",
+      "bundle_sha256": "CF1DB0C8A64784A2E708A9966FDF1A4F6E5DE1C433BC2564B1D008F445B5C5A8",
       "help_url": "https://abrmove.ru/modules/abr-paving/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -87,7 +87,7 @@
       "version": "2.0.0",
       "description": "Мост ИИ-агентов (MCP) для автоматизации работы в Civil 3D.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrMcp-2.0.0.zip",
-      "bundle_sha256": "D41F63B09FE93F6990B4CB826000520C1D4675AC9D23D98FA9996DDFB9152F50",
+      "bundle_sha256": "A0A62E707E77A79D529492D8EEBD106925F53F50956FF83969C5B66C848440E6",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
       "pro_only": true
@@ -98,7 +98,7 @@
       "version": "2.0.0",
       "description": "Конструкции дорожных одежд: назначение покрытий, узлы, ведомости.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrKdo-2.0.0.zip",
-      "bundle_sha256": "A37F6F21EBAB72FD945864C83042FE74DD2579B83A963238593DCAE70BD3CEF7",
+      "bundle_sha256": "FEF512DF552C05D5404B392451BA838AAF1DCC089973F5116B9C89FC16CDD013",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -108,7 +108,7 @@
       "version": "2.0.0",
       "description": "Проектирование проездов и преобразование в коридор Civil 3D.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrRoadPlan-2.0.0.zip",
-      "bundle_sha256": "F9E48FAA5B37DE6B07434CAA91B33E36631F307D280303C9E0619AC706E5B2E4",
+      "bundle_sha256": "F42A83133B4EB0D15F1E6C03504BEA6B05772C6C832728F8B373F785BBE65B32",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -118,7 +118,7 @@
       "version": "2.0.0",
       "description": "Управление листами чертежа: список, переименование, печать.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrSheets-2.0.0.zip",
-      "bundle_sha256": "0D9D62D15FEE8C7E6191601FC6770E18252BE9FCACD6ECBBF85CE3BC96227C48",
+      "bundle_sha256": "76156BD16E8106534476F47DA35885CB39981ADE266D14058336CE76F32B6307",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -128,7 +128,7 @@
       "version": "2.0.0",
       "description": "Вертикальная планировка, водоотвод и баланс земляных масс.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrVPlan-2.0.0.zip",
-      "bundle_sha256": "6AB586A4D7CCA380C21A2C41D24F4B9ACEE51354FDDD5F5C9CB6B9AEEFC16E3E",
+      "bundle_sha256": "5AB83AE41871D9861C7D949CE5D729F582C2E8691A70F1F15917A5C3289065F7",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     }
