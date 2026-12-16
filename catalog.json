@@ -1,5 +1,5 @@
 {
-  "catalog_version": 2,
+  "catalog_version": 3,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -9,7 +9,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrCivilModules-2.0.0.zip",
       "bundle_sha256": "B7210ECDC4DBA7BC2AFB7087518F2E2D93FE7E6987D17163BB73C23F854A3CCC",
       "help_url": "https://abrmove.ru/modules/abr-civil-modules/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrLispManager",
@@ -19,7 +19,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrLispManager-2.0.0.zip",
       "bundle_sha256": "D072AE95307E9FDD1B5E94FF380FCFDE3E4E68D14C0533FBAB891C3D50878562",
       "help_url": "https://abrmove.ru/modules/abr-lisp-manager/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrPlanStrip",
@@ -29,7 +29,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrPlanStrip-2.0.0.zip",
       "bundle_sha256": "86B1842D9C03B391943D788D8DDDDFF7B080AA0E644AE0A5D33674A457314C59",
       "help_url": "https://abrmove.ru/modules/abr-plan-strip/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrCartogram",
@@ -39,7 +39,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrCartogram-2.0.0.zip",
       "bundle_sha256": "762FECBA06D49FDC798EC4F8113A0A9B745252174C542919523CD9E3094685B9",
       "help_url": "https://abrmove.ru/modules/abr-cartogram/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrVehiclePassage",
@@ -49,7 +49,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrVehiclePassage-2.0.0.zip",
       "bundle_sha256": "A25E3D25F3C491F7A0106E07D11EE5BCBB0914DF9163CC5747EDF4FAE6DE8F9B",
       "help_url": "https://abrmove.ru/modules/abr-vehicle-passage/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrBasemap",
@@ -59,7 +59,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrBasemap-2.0.0.zip",
       "bundle_sha256": "A596D0F7CAC653C2C0E89859502A981F38875B1551D31781DB1D10FD28F9DD63",
       "help_url": "https://abrmove.ru/modules/abr-basemap/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrDemLoader",
@@ -69,7 +69,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrDemLoader-2.0.0.zip",
       "bundle_sha256": "D8002C6D793C673510A61629637E0A2E731E6D4F1A878EBDE85F8FA53F3F6AD6",
       "help_url": "https://abrmove.ru/modules/abr-dem-loader/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrPaving",
@@ -79,7 +79,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrPaving-2.0.0.zip",
       "bundle_sha256": "68C29A963914B48AFD2984B8ABB660F56C7EC7E8B4F1DD791AE8DE0BD9533543",
       "help_url": "https://abrmove.ru/modules/abr-paving/",
-      "compatibility": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrMcp",
@@ -89,7 +89,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrMcp-2.0.0.zip",
       "bundle_sha256": "D41F63B09FE93F6990B4CB826000520C1D4675AC9D23D98FA9996DDFB9152F50",
       "help_url": "https://abrmove.ru/",
-      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
       "pro_only": true
     },
     {
@@ -100,7 +100,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrKdo-2.0.0.zip",
       "bundle_sha256": "A37F6F21EBAB72FD945864C83042FE74DD2579B83A963238593DCAE70BD3CEF7",
       "help_url": "https://abrmove.ru/",
-      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrRoadPlan",
@@ -110,7 +110,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrRoadPlan-2.0.0.zip",
       "bundle_sha256": "F9E48FAA5B37DE6B07434CAA91B33E36631F307D280303C9E0619AC706E5B2E4",
       "help_url": "https://abrmove.ru/",
-      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrSheets",
@@ -120,7 +120,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrSheets-2.0.0.zip",
       "bundle_sha256": "0D9D62D15FEE8C7E6191601FC6770E18252BE9FCACD6ECBBF85CE3BC96227C48",
       "help_url": "https://abrmove.ru/",
-      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
     {
       "name": "AbrVPlan",
@@ -130,7 +130,7 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrVPlan-2.0.0.zip",
       "bundle_sha256": "6AB586A4D7CCA380C21A2C41D24F4B9ACEE51354FDDD5F5C9CB6B9AEEFC16E3E",
       "help_url": "https://abrmove.ru/",
-      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     }
   ]
 }
