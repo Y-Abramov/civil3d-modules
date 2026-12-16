@@ -1,1 +1,1 @@
-{"v":1,"kid":"abr-catalog-2026-01","sig":"KKq10GGNinlUsfWDaVGEp2svRpAbzi4e3qiXTh5fi2NpIyMTzrpWLFLcZXwnEGjIlY503hCiTelXtcUiL4PdAw"}
+{"v":1,"kid":"abr-catalog-2026-01","sig":"3d6PXTyD_4w_aAGX9BV4Og4yTAwPJRIelfyUwdIZGrNF-ffGS6Vh34SDlHiETSDKNYmbgqdb3v9nNr55UswUAg"}
