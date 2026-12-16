@@ -57,6 +57,14 @@ echo "Uploading catalog.json"
 aws s3 cp "mirror/$PREFIX/catalog.json" "s3://$BUCKET/$PREFIX/catalog.json" \
   --endpoint-url "$ENDPOINT" --acl public-read
 
+if [ -f "catalog.json.sig" ]; then
+  echo "Uploading catalog-v2.json and catalog-v2.json.sig"
+  aws s3 cp "catalog.json" "s3://$BUCKET/$PREFIX/catalog-v2.json" \
+    --endpoint-url "$ENDPOINT" --acl public-read
+  aws s3 cp "catalog.json.sig" "s3://$BUCKET/$PREFIX/catalog-v2.json.sig" \
+    --endpoint-url "$ENDPOINT" --acl public-read
+fi
+
 echo "Uploading bundles ($(ls "mirror/$PREFIX/files" | wc -l) files)"
 aws s3 sync "mirror/$PREFIX/files" "s3://$BUCKET/$PREFIX" \
   --endpoint-url "$ENDPOINT" --acl public-read
