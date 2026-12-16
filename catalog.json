@@ -1,5 +1,5 @@
 {
-  "catalog_version": 4,
+  "catalog_version": 5,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -7,7 +7,7 @@
       "version": "2.0.0",
       "description": "Каталог модулей ABR | CIVIL: установка, обновление и удаление без прав администратора.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrCivilModules-2.0.0.zip",
-      "bundle_sha256": "B7210ECDC4DBA7BC2AFB7087518F2E2D93FE7E6987D17163BB73C23F854A3CCC",
+      "bundle_sha256": "0A6931D69E4CF2A4C2F3F767CF739C445983A9B0FE55BE281F2D79F09E124250",
       "help_url": "https://abrmove.ru/modules/abr-civil-modules/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
