@@ -9,10 +9,10 @@ BUCKET="abrmove-modules"
 PREFIX="bundle"
 ENDPOINT="https://storage.yandexcloud.net"
 
-# Утилита первой установки: лежит в релизе Библиотеки модулей, в catalog.json
+# Утилита первой установки: лежит в общем релизе v2.0.0 civil3d-modules, в catalog.json
 # её нет (это не модуль Стора). Сайт даёт её ссылкой на зеркало.
 SETUP_EXE="AbrCivilSetup.exe"
-SETUP_URL="https://github.com/Y-Abramov/abrcivilmodules/releases/latest/download/$SETUP_EXE"
+SETUP_URL="https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/$SETUP_EXE"
 
 # Раскладка зеркала плоская: bundle/<имя файла>. Так её ищет утилита установки
 # (MirrorFallbackDownloader: «база зеркала + имя файла», полей в catalog.json нет),
@@ -78,5 +78,5 @@ if curl -fsSL -o "mirror/$PREFIX/$SETUP_EXE" "$SETUP_URL"; then
   aws s3 cp "mirror/$PREFIX/$SETUP_EXE" "s3://$BUCKET/$PREFIX/$SETUP_EXE" \
     --endpoint-url "$ENDPOINT" --acl public-read
 else
-  echo "  WARNING: $SETUP_EXE нет в последнем релизе abrcivilmodules - пропускаю"
+  echo "  WARNING: $SETUP_EXE нет в релизе v2.0.0 civil3d-modules - пропускаю"
 fi
