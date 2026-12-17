@@ -105,3 +105,28 @@ test('failed later page rejects the complete request and omits an unset token', 
     } });
   }), /503/);
 });
+
+test('a shared release credits each module only with its own asset', () => {
+  const url = name => `https://github.com/o/r/releases/download/v2.0.0/${name}-2.0.0.zip`;
+  const mods = [{ name: 'A', bundle_url: url('AbrA') }, { name: 'lib', bundle_url: url('AbrLib') }];
+  const shared = [{ assets: [
+    { id: 1, name: 'AbrA-2.0.0.zip', download_count: 5 },
+    { id: 2, name: 'AbrLib-2.0.0.zip', download_count: 7 },
+  ] }];
+  const result = mergeLedger({}, mods, { A: shared, lib: shared }, {}, now).modules;
+  assert.equal(result.A.total, 5);
+  assert.equal(result.lib.total, 7);
+});
+
+test('foreign assets recorded earlier are dropped, own old assets are kept', () => {
+  const url = name => `https://github.com/o/r/releases/download/v2.0.0/${name}-2.0.0.zip`;
+  const mods = [{ name: 'A', bundle_url: url('AbrA') }, { name: 'lib', bundle_url: url('AbrLib') }];
+  const prev = { schema: 1, updated_at: now, modules: { lib: { repo: 'o/r', offset: 0, total: 0, assets: {
+    '9': { name: 'AbrLib-1.0.0.zip', count: 100 },
+    '8': { name: 'AbrLibSetup.exe', count: 13 },
+    '1': { name: 'AbrA-2.0.0.zip', count: 5 },
+  } } } };
+  const entry = mergeLedger(prev, mods, { A: [], lib: [] }, { lib: 116 }, now).modules.lib;
+  assert.deepEqual(Object.keys(entry.assets).sort(), ['8', '9']);
+  assert.equal(entry.total, 229);
+});

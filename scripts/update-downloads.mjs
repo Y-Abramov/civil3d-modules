@@ -8,21 +8,38 @@ function repoFromModule(module) {
   return match ? `${match[1]}/${match[2]}` : null;
 }
 
+// Имя пакета без версии: "AbrBasemap-2.0.0.zip" -> "abrbasemap".
+function assetStem(name) {
+  return String(name).replace(/\.[A-Za-z0-9]+$/, '').replace(/-v?\d+(\.\d+)*$/, '').toLowerCase();
+}
+
+function stemFromModule(module) {
+  return typeof module.bundle_url === 'string' ? assetStem(module.bundle_url.split('/').pop()) : null;
+}
+
 function sortedEntries(object) {
   return Object.fromEntries(Object.entries(object).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
 }
 
 export function mergeLedger(prev, modules, releasesByName, offsets, nowIso) {
   const entries = new Map(Object.entries(prev?.modules ?? {}));
+  // Несколько модулей живут в одном релизе (v2.0.0 на всех), поэтому модулю
+  // засчитываются только файлы с его именем. Файлы, носящие имя другого модуля
+  // каталога, вычищаются и из прежнего журнала - так чинится старая ошибка,
+  // когда каждому модулю записывались все файлы общего релиза.
+  const stems = new Map(modules.map(module => [module.name, stemFromModule(module)]).filter(([, stem]) => stem));
   for (const module of modules) {
     const repo = repoFromModule(module);
     if (!repo) continue;
     const releases = releasesByName[module.name];
     if (releases == null) continue;
     const old = entries.get(module.name);
-    const assets = new Map(Object.entries(old?.assets ?? {}));
+    const own = stems.get(module.name);
+    const foreign = new Set([...stems].filter(([name, stem]) => name !== module.name && stem !== own).map(([, stem]) => stem));
+    const assets = new Map(Object.entries(old?.assets ?? {}).filter(([, asset]) => !foreign.has(assetStem(asset.name))));
     for (const release of releases) {
       for (const asset of release.assets ?? []) {
+        if (assetStem(asset.name) !== own) continue;
         const id = String(asset.id);
         const count = Number.isFinite(asset.download_count) && asset.download_count >= 0 ? asset.download_count : 0;
         assets.set(id, { name: asset.name, count: Math.max(assets.get(id)?.count ?? 0, count) });
