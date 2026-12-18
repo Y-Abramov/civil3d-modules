@@ -1,5 +1,5 @@
 {
-  "catalog_version": 8,
+  "catalog_version": 9,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -118,7 +118,7 @@
       "version": "2.0.0",
       "description": "Управление листами чертежа: список, переименование, печать.",
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrSheets-2.0.0.zip",
-      "bundle_sha256": "953AF1BEA34489E481AE5E7E88AE0AB9BBFCDA5482272DEC8E81BB85FF9DFADB",
+      "bundle_sha256": "95D7270F502BF9DD37E47E6FB91CB4BFA60BE8B6FCDE436188CCC3A446655DBF",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
