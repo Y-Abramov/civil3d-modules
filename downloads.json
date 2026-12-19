@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T21:58:03.366Z",
+  "updated_at": "2026-12-19T05:09:36.690Z",
   "modules": {
     "AbrBasemap": {
       "repo": "Y-Abramov/civil3d-modules",
@@ -20,7 +20,7 @@
     "AbrCartogram": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 496,
+      "total": 497,
       "assets": {
         "537457703": {
           "name": "AbrCartogram-1.0.0.zip",
@@ -36,7 +36,7 @@
         },
         "892644725": {
           "name": "AbrCartogram-2.0.0.zip",
-          "count": 43
+          "count": 44
         }
       }
     },
@@ -88,7 +88,7 @@
     "AbrMcp": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 28,
+      "total": 29,
       "assets": {
         "892644980": {
           "name": "AbrMcp-2.0.0.zip",
@@ -96,7 +96,7 @@
         },
         "894402451": {
           "name": "AbrMcp-2.0.0.zip",
-          "count": 18
+          "count": 19
         }
       }
     },
@@ -148,7 +148,7 @@
     "AbrSheets": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 43,
+      "total": 44,
       "assets": {
         "892645426": {
           "name": "AbrSheets-2.0.0.zip",
@@ -160,18 +160,18 @@
         },
         "901422952": {
           "name": "AbrSheets-2.0.0.zip",
-          "count": 3
+          "count": 4
         }
       }
     },
     "AbrVPlan": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 38,
+      "total": 39,
       "assets": {
         "892645494": {
           "name": "AbrVPlan-2.0.0.zip",
-          "count": 38
+          "count": 39
         }
       }
     },
@@ -197,7 +197,7 @@
     "abr-civil-modules": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 116,
-      "total": 594,
+      "total": 595,
       "assets": {
         "537457886": {
           "name": "AbrCivilModules-1.0.0.zip",
@@ -237,7 +237,7 @@
         },
         "894402610": {
           "name": "AbrCivilModules-2.0.1.zip",
-          "count": 41
+          "count": 42
         }
       }
     }
