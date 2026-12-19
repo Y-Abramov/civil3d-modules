@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T05:09:36.690Z",
+  "updated_at": "2026-12-19T12:02:49.264Z",
   "modules": {
     "AbrBasemap": {
       "repo": "Y-Abramov/civil3d-modules",
@@ -69,7 +69,7 @@
     "AbrLispManager": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 452,
+      "total": 453,
       "assets": {
         "537458024": {
           "name": "AbrLispManager-1.0.0.zip",
@@ -81,7 +81,7 @@
         },
         "892644708": {
           "name": "AbrLispManager-2.0.0.zip",
-          "count": 41
+          "count": 42
         }
       }
     },
@@ -148,7 +148,7 @@
     "AbrSheets": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 44,
+      "total": 45,
       "assets": {
         "892645426": {
           "name": "AbrSheets-2.0.0.zip",
@@ -160,7 +160,7 @@
         },
         "901422952": {
           "name": "AbrSheets-2.0.0.zip",
-          "count": 4
+          "count": 5
         }
       }
     },
