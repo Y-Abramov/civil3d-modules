@@ -1,5 +1,5 @@
 {
-  "catalog_version": 9,
+  "catalog_version": 10,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -84,10 +84,10 @@
     {
       "name": "AbrMcp",
       "title": "Штурвал",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Мост ИИ-агентов (MCP) для автоматизации работы в Civil 3D.",
-      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrMcp-2.0.0.zip",
-      "bundle_sha256": "C8F5C637BAE0A71AD3F7CD037964EF1961523B7235B00FF6509801E1875ED2DA",
+      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/mcp-v2.0.1/AbrMcp-2.0.1.zip",
+      "bundle_sha256": "2BF88670B657B905BD60C59704D5DED92BB7ADA947CCA82EA705513802C6B84A",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
       "pro_only": true
