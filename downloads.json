@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T05:57:49.313Z",
+  "updated_at": "2026-12-26T21:48:27.669Z",
   "modules": {
     "AbrBasemap": {
       "repo": "Y-Abramov/civil3d-modules",
@@ -20,7 +20,7 @@
     "AbrCartogram": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 534,
+      "total": 535,
       "assets": {
         "537457703": {
           "name": "AbrCartogram-1.0.0.zip",
@@ -36,7 +36,7 @@
         },
         "892644725": {
           "name": "AbrCartogram-2.0.0.zip",
-          "count": 81
+          "count": 82
         }
       }
     },
@@ -201,7 +201,7 @@
     "abr-civil-modules": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 116,
-      "total": 637,
+      "total": 638,
       "assets": {
         "537457886": {
           "name": "AbrCivilModules-1.0.0.zip",
@@ -241,7 +241,7 @@
         },
         "894402610": {
           "name": "AbrCivilModules-2.0.1.zip",
-          "count": 84
+          "count": 85
         }
       }
     }
