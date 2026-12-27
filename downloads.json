@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T21:48:27.669Z",
+  "updated_at": "2026-12-27T13:14:00.535Z",
   "modules": {
     "AbrBasemap": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 428,
+      "total": 430,
       "assets": {
         "549279759": {
           "name": "AbrBasemap-1.0.0.zip",
@@ -13,14 +13,14 @@
         },
         "892644690": {
           "name": "AbrBasemap-2.0.0.zip",
-          "count": 79
+          "count": 81
         }
       }
     },
     "AbrCartogram": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 535,
+      "total": 537,
       "assets": {
         "537457703": {
           "name": "AbrCartogram-1.0.0.zip",
@@ -36,14 +36,14 @@
         },
         "892644725": {
           "name": "AbrCartogram-2.0.0.zip",
-          "count": 82
+          "count": 84
         }
       }
     },
     "AbrDemLoader": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 427,
+      "total": 429,
       "assets": {
         "549279927": {
           "name": "AbrDemLoader-1.0.0.zip",
@@ -51,25 +51,25 @@
         },
         "892644887": {
           "name": "AbrDemLoader-2.0.0.zip",
-          "count": 79
+          "count": 81
         }
       }
     },
     "AbrKdo": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 68,
+      "total": 69,
       "assets": {
         "892713851": {
           "name": "AbrKdo-2.0.0.zip",
-          "count": 68
+          "count": 69
         }
       }
     },
     "AbrLispManager": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 489,
+      "total": 491,
       "assets": {
         "537458024": {
           "name": "AbrLispManager-1.0.0.zip",
@@ -81,14 +81,14 @@
         },
         "892644708": {
           "name": "AbrLispManager-2.0.0.zip",
-          "count": 78
+          "count": 80
         }
       }
     },
     "AbrMcp": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 39,
+      "total": 40,
       "assets": {
         "892644980": {
           "name": "AbrMcp-2.0.0.zip",
@@ -100,14 +100,14 @@
         },
         "917103003": {
           "name": "AbrMcp-2.0.1.zip",
-          "count": 6
+          "count": 7
         }
       }
     },
     "AbrPaving": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 443,
+      "total": 444,
       "assets": {
         "552397044": {
           "name": "AbrPaving-1.0.0.zip",
@@ -119,14 +119,14 @@
         },
         "892644906": {
           "name": "AbrPaving-2.0.0.zip",
-          "count": 74
+          "count": 75
         }
       }
     },
     "AbrPlanStrip": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 423,
+      "total": 425,
       "assets": {
         "537458119": {
           "name": "AbrPlanStrip-1.0.0.zip",
@@ -134,25 +134,25 @@
         },
         "892644692": {
           "name": "AbrPlanStrip-2.0.0.zip",
-          "count": 74
+          "count": 76
         }
       }
     },
     "AbrRoadPlan": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 70,
+      "total": 71,
       "assets": {
         "892645389": {
           "name": "AbrRoadPlan-2.0.0.zip",
-          "count": 70
+          "count": 71
         }
       }
     },
     "AbrSheets": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 77,
+      "total": 78,
       "assets": {
         "892645426": {
           "name": "AbrSheets-2.0.0.zip",
@@ -164,25 +164,25 @@
         },
         "901422952": {
           "name": "AbrSheets-2.0.0.zip",
-          "count": 37
+          "count": 38
         }
       }
     },
     "AbrVPlan": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 72,
+      "total": 73,
       "assets": {
         "892645494": {
           "name": "AbrVPlan-2.0.0.zip",
-          "count": 72
+          "count": 73
         }
       }
     },
     "AbrVehiclePassage": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 465,
+      "total": 466,
       "assets": {
         "537458190": {
           "name": "AbrVehiclePassage-1.0.0.zip",
@@ -194,14 +194,14 @@
         },
         "892644723": {
           "name": "AbrVehiclePassage-2.0.0.zip",
-          "count": 75
+          "count": 76
         }
       }
     },
     "abr-civil-modules": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 116,
-      "total": 638,
+      "total": 640,
       "assets": {
         "537457886": {
           "name": "AbrCivilModules-1.0.0.zip",
@@ -241,7 +241,7 @@
         },
         "894402610": {
           "name": "AbrCivilModules-2.0.1.zip",
-          "count": 85
+          "count": 87
         }
       }
     }
