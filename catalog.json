@@ -1,5 +1,5 @@
 {
-  "catalog_version": 10,
+  "catalog_version": 11,
   "modules": [
     {
       "name": "abr-civil-modules",
@@ -44,12 +44,13 @@
     {
       "name": "AbrVehiclePassage",
       "title": "Проезд ТС",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Проверка проезда расчётного транспортного средства: коридоры следа колёс и габарита кузова.",
-      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.0/AbrVehiclePassage-2.0.0.zip",
-      "bundle_sha256": "7F6697CD9D75E2AF1C814596F246703179B38E5D0A5C70A7330EF9630835BF63",
+      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/passage-v2.0.1/AbrVehiclePassage-2.0.1.zip",
+      "bundle_sha256": "FCC4635DDA209CA356613B688423888E7FBB85DF6D11CEA50F7A06E2F3A682C5",
       "help_url": "https://abrmove.ru/modules/abr-vehicle-passage/",
-      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
+      "pro_only": true
     },
     {
       "name": "AbrBasemap",
@@ -131,6 +132,39 @@
       "bundle_sha256": "5AB83AE41871D9861C7D949CE5D729F582C2E8691A70F1F15917A5C3289065F7",
       "help_url": "https://abrmove.ru/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
+    },
+    {
+      "name": "AbrInsolation",
+      "title": "Инсоляция",
+      "version": "2.0.0",
+      "description": "Часы солнца на генплане: карта участка, проверка площадок по СанПиН 1.2.3685-21, посадка домов с пересчётом, солнце на стенах, роза ветров и вставка карты в чертёж.",
+      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/insolation-v2.0.0/AbrInsolation-2.0.0.zip",
+      "bundle_sha256": "54598A387A244AE7918A85F01B5D428B12A7F7EA436A312A6CDBD95218E9FAA7",
+      "help_url": "https://abrmove.ru/modules/abr-insolation/",
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
+      "pro_only": true
+    },
+    {
+      "name": "AbrSxema",
+      "title": "Схема стока",
+      "version": "2.0.0",
+      "description": "Водосборы и водотоки по поверхности, расходы дождевых паводков по СП 529.1325800.2023, понижения рельефа с наполнением дождём, кривые водохранилища и ведомости в чертёж.",
+      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/sxema-v2.0.0/AbrSxema-2.0.0.zip",
+      "bundle_sha256": "CEE87F0658F017D01C72E46B73151102FD04CABEC9590B7F481F2950396E3A17",
+      "help_url": "https://abrmove.ru/modules/abr-sxema/",
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
+      "pro_only": true
+    },
+    {
+      "name": "AbrSolids",
+      "title": "3D-тела",
+      "version": "2.0.0",
+      "description": "Послойные 3D-тела покрытий, бортов и коридоров с характеристиками для IFC и ведомостью объёмов.",
+      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/solids-v2.0.0/AbrSolids-2.0.0.zip",
+      "bundle_sha256": "1AD081E87A24DBD57581909CED7522CB3451F976A5E2E9A6CA76083D246067C1",
+      "help_url": "https://abrmove.ru/modules/abr-solids/",
+      "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
+      "pro_only": true
     }
   ]
 }
