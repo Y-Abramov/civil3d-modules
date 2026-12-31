@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:29:49.064Z",
+  "updated_at": "2026-12-31T06:18:03.136Z",
   "modules": {
     "AbrBasemap": {
       "repo": "Y-Abramov/civil3d-modules",
@@ -182,7 +182,7 @@
     "AbrVehiclePassage": {
       "repo": "Y-Abramov/civil3d-modules",
       "offset": 0,
-      "total": 476,
+      "total": 477,
       "assets": {
         "537458190": {
           "name": "AbrVehiclePassage-1.0.0.zip",
@@ -198,7 +198,7 @@
         },
         "973018078": {
           "name": "AbrVehiclePassage-2.0.1.zip",
-          "count": 2
+          "count": 3
         }
       }
     },
