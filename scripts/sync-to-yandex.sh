@@ -27,6 +27,18 @@ jq -c '.modules[]' catalog.json | while read -r entry; do
   filename=$(basename "$bundle_url")
   target="mirror/$PREFIX/files/$filename"
 
+  # Пакет уже на зеркале и сумма совпала - с GitHub не качаем: каждая такая загрузка
+  # прибавляла +1 к счётчику скачиваний каждого модуля при каждой правке каталога.
+  mirrored="mirror/check-$filename"
+  if [ -n "$expected" ] &&
+     curl -fsSL -o "$mirrored" "$ENDPOINT/$BUCKET/$PREFIX/$filename" 2>/dev/null &&
+     [ "$(sha256sum "$mirrored" | cut -d' ' -f1)" = "$expected" ]; then
+    rm -f "$mirrored"
+    echo "$filename: уже на зеркале, sha256 ok"
+    continue
+  fi
+  rm -f "$mirrored"
+
   echo "Downloading $filename from $bundle_url"
   curl -fsSL -o "$target" "$bundle_url"
 
@@ -45,6 +57,18 @@ jq -c '.modules[]' catalog.json | while read -r entry; do
     exit 1
   fi
   echo "  sha256 ok"
+done
+
+# Обложки карточек (cover_url, cover_sha256) лежат в covers/ этого же репозитория. На зеркало -
+# в ту же плоскую папку: Библиотека ищет запасной адрес по имени файла.
+jq -r '.modules[] | select(.cover_url) | [(.cover_url | split("/") | last), (.cover_sha256 // "")] | @tsv' catalog.json |
+while IFS=$'\t' read -r filename expected; do
+  actual=$(sha256sum "covers/$filename" | cut -d' ' -f1)
+  if [ "$actual" != "$(echo "$expected" | tr 'A-F' 'a-f')" ]; then
+    echo "ERROR: sha256 обложки не совпал: $filename" >&2
+    exit 1
+  fi
+  cp "covers/$filename" "mirror/$PREFIX/files/$filename"
 done
 
 # bundle_url в зеркальном catalog.json указывает на зеркальные же .zip -

@@ -1,3 +1,7 @@
 {
-  "abr-civil-modules": 116
+  "abr-civil-modules": 116,
+  "AbrInsolation": -4,
+  "AbrSxema": -3,
+  "AbrSolids": -3,
+  "AbrVehiclePassage": -3
 }
