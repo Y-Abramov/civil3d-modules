@@ -1,13 +1,13 @@
 {
-  "catalog_version": 11,
+  "catalog_version": 12,
   "modules": [
     {
       "name": "abr-civil-modules",
       "title": "Библиотека модулей",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "description": "Каталог модулей ABR | CIVIL: установка, обновление и удаление без прав администратора.",
-      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.0.1/AbrCivilModules-2.0.1.zip",
-      "bundle_sha256": "ED4BD31E0DE07CA7E3B047D86612EF0DD794EFA770FF09C80F3E885CB65C9899",
+      "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/v2.1.0/AbrCivilModules-2.1.0.zip",
+      "bundle_sha256": "A3703DCA28717F26F915AEA41D3FD3BDBC3D541F69B134FAF7AE5125177A2533",
       "help_url": "https://abrmove.ru/modules/abr-civil-modules/",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"]
     },
@@ -141,6 +141,8 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/insolation-v2.0.0/AbrInsolation-2.0.0.zip",
       "bundle_sha256": "54598A387A244AE7918A85F01B5D428B12A7F7EA436A312A6CDBD95218E9FAA7",
       "help_url": "https://abrmove.ru/modules/abr-insolation/",
+      "cover_url": "https://raw.githubusercontent.com/Y-Abramov/civil3d-modules/main/covers/AbrInsolation-3de77bdd.png",
+      "cover_sha256": "3DE77BDDE38C1C1FA99D8E5C80B74D390231C93476660449E7D129E72A7A140D",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
       "pro_only": true
     },
@@ -152,6 +154,8 @@
       "bundle_url": "https://github.com/Y-Abramov/civil3d-modules/releases/download/sxema-v2.0.0/AbrSxema-2.0.0.zip",
       "bundle_sha256": "CEE87F0658F017D01C72E46B73151102FD04CABEC9590B7F481F2950396E3A17",
       "help_url": "https://abrmove.ru/modules/abr-sxema/",
+      "cover_url": "https://raw.githubusercontent.com/Y-Abramov/civil3d-modules/main/covers/AbrSxema-f348b12d.png",
+      "cover_sha256": "F348B12D9E6328781A8097F4AE29FABFB8587BF8FDB48CBF1397ADA3F7B6DB01",
       "compatibility": ["2021", "2022", "2023", "2024", "2025", "2026", "2027"],
       "pro_only": true
     },
